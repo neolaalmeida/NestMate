@@ -1,0 +1,28 @@
+
+# Dependencies
+node_modules/
+
+# Private credentials
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+
+# System files
+.DS_Store
+
+# Logs and backups
+*.log
+*.backup
+
+# Uploaded receipts
+uploads/
+
+# Editor settings
+.vscode/
+
+# Project archives
+*.zip
